@@ -1,7 +1,7 @@
 # Assembly of Thermistor Board
 
-<a href="..\assets\pictures\Temp_Top_Open_with_Plugins_2.jpg" target="_blank">
-  <img src="..\assets\pictures\Temp_Top_Open_with_Plugins_2.jpg" style="width: 600px;">
+<a href=".\assets\pictures\Temp_Top_Open_with_Plugins_2.jpg" target="_blank">
+  <img src=".\assets\pictures\Temp_Top_Open_with_Plugins_2.jpg" style="width: 600px;">
 </a>
 
 ## Board Recommendation
@@ -67,12 +67,12 @@ PAD       | Function        | Thing Plus    | Feather
 - [Thing Plus C Pinout](https://cdn.sparkfun.com/assets/3/9/5/f/e/SparkFun_Thing_Plus_ESP32_WROOM_C_graphical_datasheet2.pdf)
 - [ESP32 S3 Pinout](https://learn.adafruit.com/assets/110811)
 
-<a href="../assets/ThingPlusC_PinOut.png" target="_blank"> 
-  <img src="../assets/ThingPlusC_PinOut.png" style="width: 500px;">
+<a href="./assets/ThingPlusC_PinOut.png" target="_blank"> 
+  <img src="./assets/ThingPlusC_PinOut.png" style="width: 500px;">
 </a>
 
-<a href="../assets/adafruit_products_Adafruit_Feather_ESP32-S3_Pinout.png" target="_blank">
-  <img src="../assets/adafruit_products_Adafruit_Feather_ESP32-S3_Pinout.png" style="width: 500px;">
+<a href="./assets/adafruit_products_Adafruit_Feather_ESP32-S3_Pinout.png" target="_blank">
+  <img src="./assets/adafruit_products_Adafruit_Feather_ESP32-S3_Pinout.png" style="width: 500px;">
 </a>
 
 
@@ -80,7 +80,7 @@ PAD       | Function        | Thing Plus    | Feather
 
 The resistors are configured the following way:
 
-<img src="../assets/Wheatstone.svg" alt="drawing" height="300"/>
+<img src="./assets/Wheatstone.svg" alt="drawing" height="300"/>
 
 made with https://www.circuit-diagram.org/editor
 
