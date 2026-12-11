@@ -6,7 +6,6 @@
 
 This Thermistor solution is based on a calibrated Wheatstone bridge. The Voltage potential over the thermistor is measured  and compared to a fixed voltage divider. Three thermistors can be measured using the micro controllers internal analog to digital converter. In order to achieve accuracy, the ADC is run a audio frequencies and measurements are averaged. Although ESP32 internal ADC is not of high quality, with the help of linearization and signal averaging, accurate temperature readings are achieved. 
 
-
 ## Costs &#36;
 
 | Item        | Quantity at Purchase | Costs  | Source            | Cost per Brick
@@ -66,4 +65,4 @@ These are the links to the OnShape Design files, which you can edit and modify i
   - [Temperature Brick Side Plate](https://cad.onshape.com/documents/dac7e67c5b0270015712d245/w/d60526c34fb0e9aab2c02a4b/e/a363f2f519f137cd253c6eda?renderMode=0&uiState=6712d9ca15dc976491f436f6)
 
 ## Assembly Instructions  &#128736;
-  - [Assembly Instructions](assembly.md)
+  - [Assembly Instructions](Assembly.md)
